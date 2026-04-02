@@ -4,9 +4,9 @@
   <img src="https://komarev.com/ghpvc/?username=It-iandeepak&style=flat-square&color=blue" alt="Profile Views"/>
   
   [![GitHub followers](https://img.shields.io/github/followers/It-iandeepak?label=Follow&style=social)](https://github.com/It-iandeepak)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](add-your-linkedin-url)
-  [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange)](add-your-leetcode-url)
-  [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-green)](add-your-gfg-url)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)]([add-your-linkedin-url](https://www.linkedin.com/in/deepak-kumar-18999232b/))
+  [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange)](https://leetcode.com/u/itsdeepakashi/)
+  [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-green)]([add-your-gfg-url](https://www.geeksforgeeks.org/profile/deepakkuma46hj?tab=activity))
 </div>
 
 <p align="center">🏠 Bhiali, Chhattisgarh, India</p>
